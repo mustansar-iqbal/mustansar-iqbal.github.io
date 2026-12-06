@@ -48,14 +48,14 @@ export const expertise: ExpertiseArea[] = [
   {
     id: 'research',
     title: 'Agent Reliability Research',
-    blurb: 'Evaluating how multi-step LLM agents select tools, execute actions, and recover from failures.',
+    blurb: 'Ongoing research into how multi-step LLM agents select tools, execute actions, and recover from failures.',
     items: [
       'Tool-calling evaluation',
       'Trajectory-level reliability',
       'Failure detection and recovery',
       'Locally hosted LLMs',
       'Reproducible methodology',
-      'Benchmarking',
+      'API-Bank and StableToolBench',
     ],
   },
 ];

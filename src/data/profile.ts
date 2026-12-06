@@ -14,7 +14,7 @@ export const profile = {
   label: 'Software Engineer | AI & Agentic Systems | Backend & Quality Engineering',
   location: 'Islamabad, Pakistan',
   tagline: 'Backend engineering, browser and API automation, and LLM-based workflows, validated end to end.',
-  headline: 'Deterministic engineering first. AI where it earns its place.',
+  headline: 'Software Engineer building AI-powered systems, intelligent automation, and reliable software products.',
   intro:
     'I build and validate production workflows end-to-end, from backend implementation and test automation to AI-assisted recovery and release validation.',
   availability: 'Open to interesting engineering opportunities.',

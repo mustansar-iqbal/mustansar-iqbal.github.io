@@ -41,9 +41,10 @@ export const projects: Project[] = [
       { title: 'Quote-data validation', body: 'Results are validated and repaired while critical quote data stays under deterministic logic.' },
       { title: 'Evidence capture', body: 'DOM snapshots and screenshots make failures traceable and debuggable.' },
     ],
-    contribution: 'Designed and built this workflow automation as Automation Engineer at ReFocus AI Inc.',
+    contribution:
+      'Contributed to this workflow automation as Automation Engineer at ReFocus AI Inc.: browser workflows, LLM fallback and recovery, output validation and repair, and evidence capture.',
     stack: ['TypeScript', 'Node.js', 'Playwright', 'Stagehand', 'Claude Sonnet', 'AWS Bedrock'],
-    status: { kind: 'professional', label: 'Professional work', note: 'No public repository.' },
+    status: { kind: 'professional', label: 'Professional work', note: 'Flagship project. No public repository.' },
     principle:
       'Use deterministic automation wherever possible. Introduce AI when ambiguity or recovery requires intelligent interpretation.',
     notice:
@@ -84,8 +85,8 @@ export const projects: Project[] = [
       { title: 'Structured, grounded responses', body: 'Responses are structured and tied to tool results.' },
       { title: 'Edge-case evaluation', body: 'Scenarios target unusual and failure-prone inputs, not just the happy path.' },
     ],
-    contribution: 'Hands-on design and evaluation of the assistant.',
-    stack: ['Python', 'Claude API', 'MCP', 'LLMs', 'Tool calling'],
+    contribution: 'Hands-on exploration of tool integrations and evaluation scenarios.',
+    stack: ['Python', 'MCP', 'LLMs', 'Tool calling'],
     status: { kind: 'prototype', label: 'Hands-on project', note: 'Not presented as a production deployment.' },
     links: [],
   },

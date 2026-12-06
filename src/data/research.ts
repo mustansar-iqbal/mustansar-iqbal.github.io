@@ -24,12 +24,12 @@ export const research = {
     },
     {
       name: 'Ollama',
-      note: 'Runtime for hosting LLMs locally as part of the experimental setup.',
+      note: 'Runtime for hosting LLMs locally, being explored for the experimental setup.',
       href: 'https://ollama.com',
     },
     {
       name: 'Tool-calling evaluation workflows',
-      note: 'Repeatable workflows for scoring tool-calling behavior across whole trajectories.',
+      note: 'Evaluation workflows for scoring tool-calling behavior across whole trajectories, under exploration.',
     },
   ] as { name: string; note: string; href?: string }[],
 };

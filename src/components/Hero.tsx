@@ -39,7 +39,7 @@ export default function Hero() {
 
         <div className="mt-10 grid gap-12 lg:mt-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
-            <p className="display max-w-[24ch] text-[clamp(1.75rem,3.4vw,3rem)] leading-[1.1]">{profile.headline}</p>
+            <p className="display max-w-[32ch] text-[clamp(1.5rem,2.6vw,2.4rem)] leading-[1.15]">{profile.headline}</p>
             <p className="mt-6 max-w-xl text-ink-2">{profile.intro}</p>
 
             <div className="mt-9 flex flex-wrap gap-3">
