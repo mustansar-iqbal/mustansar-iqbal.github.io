@@ -85,9 +85,9 @@ export const projects: Project[] = [
       { title: 'Structured, grounded responses', body: 'Responses are structured and tied to tool results.' },
       { title: 'Edge-case evaluation', body: 'Scenarios target unusual and failure-prone inputs, not just the happy path.' },
     ],
-    contribution: 'Hands-on exploration of tool integrations and evaluation scenarios.',
+    contribution: 'Built during company hackathons as hands-on exploration of tool integrations and evaluation scenarios.',
     stack: ['Python', 'MCP', 'LLMs', 'Tool calling'],
-    status: { kind: 'prototype', label: 'Hands-on project', note: 'Not presented as a production deployment.' },
+    status: { kind: 'prototype', label: 'Hackathon project', note: 'Not a production deployment. No public repository.' },
     links: [],
   },
   {

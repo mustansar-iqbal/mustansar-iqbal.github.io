@@ -80,7 +80,7 @@ export const skillTiers: SkillTier[] = [
       { title: 'Java testing', items: ['Java', 'JUnit'] },
       {
         title: 'Cloud services',
-        items: ['Azure Key Vault', 'Microsoft Entra ID', 'Application Insights', 'AWS Lambda', 'Amazon EC2', 'Amazon ECS', 'AWS Secrets Manager'],
+        items: ['Azure Key Vault', 'Microsoft Entra ID', 'Application Insights'],
       },
       { title: 'IDEs & database tools', items: ['VS Code', 'Visual Studio', 'SQL Server Management Studio'] },
     ],
