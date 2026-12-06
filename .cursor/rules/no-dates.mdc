@@ -1,0 +1,5 @@
+---
+description: Portfolio content rule - no dates
+alwaysApply: true
+---
+Never display dates on the portfolio site: no start/end dates, years, durations ("6 months"), "Since ...", date ranges, or copyright years. Applies to every section. Do not add dates in future updates unless the user explicitly asks.

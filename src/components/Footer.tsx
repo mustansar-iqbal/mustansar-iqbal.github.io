@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="border-t border-ink py-10">
       <div className="wrap flex flex-col gap-6 text-sm sm:flex-row sm:items-center sm:justify-between">
         <p>
-          &copy; {new Date().getFullYear()} {profile.name}
+          &copy; {profile.name}
         </p>
         <ul className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Footer links">
           {(['github', 'linkedin', 'email'] as const).map((k) => (

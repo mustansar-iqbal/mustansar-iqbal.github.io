@@ -1,7 +1,7 @@
+/** PERMANENT RULE: no dates, years, durations or date ranges anywhere on the site. */
 export interface ExperienceEntry {
   company: string;
   role: string;
-  period: string;
   summary: string;
   highlights: string[];
   current?: boolean;
@@ -13,7 +13,6 @@ export const experience: ExperienceEntry[] = [
   {
     company: 'ReFocus AI Inc.',
     role: 'Automation Engineer',
-    period: 'June 2026 — Present',
     current: true,
     summary:
       'Working on intelligent automation systems that combine deterministic browser workflows with LLM-assisted recovery and validation.',
@@ -29,7 +28,6 @@ export const experience: ExperienceEntry[] = [
   {
     company: 'Previous employer',
     role: 'Role title',
-    period: 'Start — End',
     placeholder: true,
     summary: 'Placeholder. Add verified earlier employment in src/data/experience.ts.',
     highlights: [],

@@ -15,8 +15,7 @@ export default function Experience() {
                 className={`absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full ${e.current ? 'bg-accent ring-4 ring-accent/25' : 'bg-paper ring-1 ring-ink/40'}`}
               />
               <Reveal className="lg:col-span-4">
-                <p className="eyebrow">{e.period}</p>
-                <p className="mt-2 text-sm text-ink-2">{e.placeholder ? 'Placeholder' : e.current ? 'Current' : ''}</p>
+                <p className="eyebrow">{e.placeholder ? 'Placeholder' : e.current ? 'Current role' : 'Previous role'}</p>
               </Reveal>
               <Reveal delay={0.08} className={`mt-4 lg:col-span-8 lg:mt-0 ${e.placeholder ? 'border border-dashed border-ink/30 p-6 text-mute' : ''}`}>
                 <h3 className="display text-[clamp(1.7rem,3vw,2.6rem)]">{e.role}</h3>
