@@ -19,7 +19,7 @@ export const profile = {
     'I build and validate production workflows end-to-end, from backend implementation and test automation to AI-assisted recovery and release validation.',
   availability: 'Open to interesting engineering opportunities.',
   links: {
-    github: 'https://github.com/mustansariqbal',
+    github: 'https://github.com/mustansar-iqbal',
     linkedin: 'https://www.linkedin.com/in/mustansar-iqbal-hamza/',
     email: 'mustansariqbal45@gmail.com',
     resume: '', // Only set when a real file exists in /public (none today).
