@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import type { ReactNode } from 'react';
 
 interface Props {
@@ -10,7 +10,7 @@ interface Props {
 /** Subtle fade/rise on first view. Reduced-motion handled globally by MotionConfig. */
 export default function Reveal({ children, delay = 0, className }: Props) {
   return (
-    <motion.div
+    <m.div
       className={className}
       initial={{ opacity: 0, y: 18 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -18,6 +18,6 @@ export default function Reveal({ children, delay = 0, className }: Props) {
       transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 }

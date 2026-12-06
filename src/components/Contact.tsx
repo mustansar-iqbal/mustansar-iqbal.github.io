@@ -13,7 +13,7 @@ export default function Contact() {
       <div className="wrap">
         <Reveal>
           <p className="eyebrow flex items-center gap-3">
-            <span className="text-accent-ink">08</span>
+            <span className="text-accent-ink">09</span>
             <span className="h-px w-10 bg-ink/30" aria-hidden />
             Contact
           </p>
@@ -38,10 +38,14 @@ export default function Contact() {
                 <li key={k} className="flex items-center justify-between gap-4 py-4">
                   <span className="eyebrow">{k}</span>
                   <ContactLink kind={k} className="font-display text-xl underline decoration-line underline-offset-4 hover:decoration-accent-ink">
-                    {k === 'github' ? 'mustansar-iqbal' : undefined}
+                    {k === 'github' ? profile.links.github.split('/').pop() : undefined}
                   </ContactLink>
                 </li>
               ))}
+              <li className="flex items-center justify-between gap-4 py-4">
+                <span className="eyebrow">location</span>
+                <span className="font-display text-xl">{profile.location}</span>
+              </li>
             </ul>
           </Reveal>
         </div>

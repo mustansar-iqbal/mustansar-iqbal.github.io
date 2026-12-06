@@ -17,7 +17,7 @@ const markGlyph = { ok: '✓', fail: '✗', assist: '↻' } as const;
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-svh flex-col justify-end pb-14 pt-28 lg:pt-32">
+    <section id="home" className="relative flex min-h-svh flex-col justify-end pb-12 pt-24 lg:pt-28">
       <div className="wrap">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b border-line pb-4">
           <p className="eyebrow">{profile.label}</p>
@@ -30,16 +30,16 @@ export default function Hero() {
           </p>
         </div>
 
-        <h1 className="display mt-10 text-[clamp(3.4rem,12vw,10.5rem)] leading-[0.9]">
+        <h1 className="display mt-8 text-[clamp(2.9rem,9.5vw,8.25rem)] leading-[0.9]">
           Mustansar
           <br />
-          <span className="italic text-accent-ink">Iqbal</span>
+          <span className="italic text-accent-ink">Iqbal Hamza</span>
           <span className="text-accent">.</span>
         </h1>
 
-        <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-8">
+        <div className="mt-10 grid gap-12 lg:mt-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
-            <p className="display max-w-[22ch] text-[clamp(1.75rem,3.4vw,3rem)] leading-[1.1]">{profile.headline}</p>
+            <p className="display max-w-[24ch] text-[clamp(1.75rem,3.4vw,3rem)] leading-[1.1]">{profile.headline}</p>
             <p className="mt-6 max-w-xl text-ink-2">{profile.intro}</p>
 
             <div className="mt-9 flex flex-wrap gap-3">

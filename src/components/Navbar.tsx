@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, m } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { nav, profile } from '../data/profile';
 import { useActiveSection } from '../hooks/useActiveSection';
@@ -43,7 +43,7 @@ export default function Navbar() {
         Skip to content
       </a>
       <div className="wrap flex h-16 items-center justify-between">
-        <a href="#home" className="flex items-center gap-2 font-display text-lg tracking-tight" aria-label="Mustansar Iqbal — back to top">
+        <a href="#home" className="flex items-center gap-2 font-display text-lg tracking-tight" aria-label={`${profile.name} — back to top`}>
           <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />
           {profile.name}
         </a>
@@ -57,9 +57,7 @@ export default function Navbar() {
               className={`relative px-3 py-2 text-sm transition-colors hover:text-ink ${active === n.id ? 'text-ink' : 'text-mute'}`}
             >
               {n.label}
-              {active === n.id && (
-                <motion.span layoutId="nav-active" className="absolute inset-x-3 -bottom-0.5 h-px bg-accent-ink" />
-              )}
+              {active === n.id && <span className="absolute inset-x-3 -bottom-0.5 h-px bg-accent-ink" />}
             </a>
           ))}
           {resume && (
@@ -83,7 +81,7 @@ export default function Navbar() {
 
       <AnimatePresence>
         {open && (
-          <motion.nav
+          <m.nav
             id="mobile-menu"
             aria-label="Mobile"
             className="wrap fixed inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto bg-paper pb-10 lg:hidden"
@@ -112,7 +110,7 @@ export default function Navbar() {
                 Resume / CV
               </a>
             )}
-          </motion.nav>
+          </m.nav>
         )}
       </AnimatePresence>
     </header>

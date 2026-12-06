@@ -6,7 +6,7 @@ export default function Philosophy() {
     <section id="philosophy" aria-labelledby="philosophy-title" className="py-24 lg:py-36">
       <div className="wrap">
         <h2 id="philosophy-title" className="eyebrow mb-10">
-          <span className="text-accent-ink">07</span> &nbsp;/&nbsp; Professional philosophy
+          <span className="text-accent-ink" aria-hidden>08 &nbsp;/&nbsp;</span> Professional philosophy
         </h2>
         <ol>
           {philosophy.map((p, i) => (

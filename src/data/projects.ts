@@ -1,4 +1,4 @@
-export type StatusKind = 'ongoing' | 'internal' | 'practice';
+export type StatusKind = 'professional' | 'prototype' | 'capability';
 
 export interface ProjectStep {
   title: string;
@@ -25,94 +25,89 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: 'insurance-automation',
+    id: 'insurance-workflow-automation',
     index: '01',
-    name: 'Intelligent Insurance Portal Automation',
-    category: 'AI Engineering / Browser Automation',
-    summary: 'Deterministic-first insurance portal automation with intelligent LLM-assisted recovery.',
+    name: 'Insurance Carrier Workflow Automation',
+    category: 'AI Automation / Browser Automation',
+    summary:
+      'Multi-step browser automation for insurance quote workflows, covering authentication, customer and risk data entry, quote submission, and quote-result extraction.',
     context: 'ReFocus AI Inc.',
     problem:
-      'Web portals are built for people. Pages change, sessions time out, and responses are inconsistent. Purely scripted automation is brittle, while purely LLM-driven automation is unpredictable. The challenge is combining both without losing control.',
+      'A quote workflow spans many dynamic steps across carrier portals. One wrong value produces an inaccurate quote, and one unexpected page can stall the whole run. Scripted automation is brittle, and fully LLM-driven automation is unpredictable.',
     approach: [
-      { title: 'Deterministic execution', body: 'Predictable browser actions run as plain, testable automation.' },
-      { title: 'LLM-assisted interpretation and recovery', body: 'Intelligence is invoked only when ambiguity or a failure needs interpretation, including timeout recovery.' },
-      { title: 'Validation and repair', body: 'Problematic model outputs, such as malformed JSON, are validated and repaired rather than trusted.' },
-      { title: 'Evidence capture', body: 'DOM and screenshot evidence supports debugging and traceability.' },
-      { title: 'Sensitive-data-aware handling', body: 'Prompt sanitisation plus OTP and sensitive-data redaction before anything reaches a model.' },
+      { title: 'Deterministic browser automation', body: 'Playwright and Stagehand drive authentication, data entry, submission, and result extraction as predictable steps.' },
+      { title: 'Checkpoints and state handling', body: 'Workflow checkpoints keep multi-step runs recoverable instead of restarting from scratch.' },
+      { title: 'LLM fallback and recovery', body: 'Claude Sonnet through AWS Bedrock handles failed, dynamic, or unexpected interactions, with failure diagnosis and recovery.' },
+      { title: 'Quote-data validation', body: 'Results are validated and repaired while critical quote data stays under deterministic logic.' },
+      { title: 'Evidence capture', body: 'DOM snapshots and screenshots make failures traceable and debuggable.' },
     ],
-    contribution:
-      'Automation engineering on this system at ReFocus AI Inc.: browser workflows, LLM fallback and recovery, output validation and repair, and evidence capture.',
-    stack: ['Stagehand', 'Claude Sonnet', 'AWS Bedrock', 'Browser automation'],
-    status: {
-      kind: 'internal',
-      label: 'Internal work',
-      note: 'No public repository. No metrics published.',
-    },
+    contribution: 'Designed and built this workflow automation as Automation Engineer at ReFocus AI Inc.',
+    stack: ['TypeScript', 'Node.js', 'Playwright', 'Stagehand', 'Claude Sonnet', 'AWS Bedrock'],
+    status: { kind: 'professional', label: 'Professional work', note: 'No public repository.' },
     principle:
       'Use deterministic automation wherever possible. Introduce AI when ambiguity or recovery requires intelligent interpretation.',
     notice:
-      'Architecture is described conceptually. Customer details, code, credentials, and internal implementation are intentionally not published.',
+      'Described conceptually. Customer details, code, credentials, and internal implementation are intentionally not published.',
     links: [],
   },
   {
-    id: 'llm-agent-reliability',
+    id: 'ci-failure-triage',
     index: '02',
-    name: 'LLM Agent Reliability Research',
-    category: 'AI Research / LLM Evaluation',
-    summary: 'Investigating how reliability failures emerge across multi-step tool-calling trajectories in LLM-powered agents.',
-    context: 'A Trajectory-Level Reliability Testing for Multi-Step Tool-Calling LLM Agents',
+    name: 'AI-Assisted CI Failure Triage',
+    category: 'AI Engineering / Developer Productivity',
+    summary:
+      'A prototype exploring AI-assisted analysis of CI artifacts to classify failures into product defects, environment issues, test-data problems, and flaky tests.',
     problem:
-      'Agents are usually evaluated one tool call at a time. Real tasks chain many calls, and a small early error can derail an entire run. Per-call scores do not show that.',
+      'When a pipeline fails, engineers spend time working out whether the cause is the product, the environment, the test data, or the test itself. That first triage step is repetitive and a good candidate for assistance.',
     approach: [
-      { title: 'Benchmarks', body: 'API-Bank and StableToolBench as evaluation resources.' },
-      { title: 'Trajectory-level evaluation', body: 'Assess complete multi-step executions instead of isolated calls.' },
-      { title: 'Failure analysis', body: 'Classify tool selection and execution failures and study recovery mechanisms.' },
-      { title: 'Reliability metrics', body: 'Empirical evaluation grounded in measurable reliability signals.' },
+      { title: 'CI artifacts as input', body: 'Build output and failure artifacts from Jenkins runs are the raw material for analysis.' },
+      { title: 'LLM-assisted classification', body: 'Failures are classified as product defect, environment issue, test-data problem, or flaky test.' },
+      { title: 'MCP concepts', body: 'Explores how tool-style access to CI context could feed the analysis.' },
     ],
-    contribution: 'Independent research: question design, evaluation approach, and experimentation.',
-    stack: ['API-Bank', 'StableToolBench', 'Tool-calling LLM agents', 'Python'],
-    status: {
-      kind: 'ongoing',
-      label: 'Ongoing research',
-      note: 'No results published. Not completed.',
-    },
+    contribution: 'Hands-on exploration and prototyping of the approach.',
+    stack: ['Python', 'Jenkins', 'MCP concepts', 'LLMs'],
+    status: { kind: 'prototype', label: 'Prototype', note: 'Hands-on project, not a deployed product.' },
     links: [],
   },
   {
-    id: 'test-automation',
+    id: 'llm-support-assistant',
     index: '03',
-    name: 'Automated Testing Frameworks',
-    category: 'Quality Engineering / Test Automation',
-    summary: 'Developing and maintaining UI and API automation workflows to improve regression coverage and software reliability.',
+    name: 'LLM Chatbot / Support Assistant',
+    category: 'AI / LLM Applications',
+    summary:
+      'An LLM-powered assistant with tool integrations and evaluation scenarios for tool selection, edge cases, and grounded responses.',
     problem:
-      'Without automated checks, regressions reach users and releases slow down. Tests only help if they are planned, maintainable, and run on every change.',
+      'A support assistant is only useful if it picks the right tool, answers from real data instead of guessing, and handles awkward inputs gracefully.',
     approach: [
-      { title: 'UI automation', body: 'End-to-end flows with Cypress and Playwright.' },
-      { title: 'API validation', body: 'Postman collections and Swagger/OpenAPI-driven checks.' },
-      { title: 'Regression testing and test planning', body: 'Coverage decided deliberately around risk.' },
-      { title: 'CI/CD integration', body: 'Suites run in GitHub Actions pipelines.' },
-      { title: 'Failure investigation', body: 'Separating product defects from flaky tests, with PostgreSQL used for data verification.' },
+      { title: 'Tool integrations', body: 'The assistant is connected to tools through MCP and tool calling.' },
+      { title: 'Tool selection', body: 'Evaluation scenarios check whether the right tool is chosen for a request.' },
+      { title: 'Structured, grounded responses', body: 'Responses are structured and tied to tool results.' },
+      { title: 'Edge-case evaluation', body: 'Scenarios target unusual and failure-prone inputs, not just the happy path.' },
     ],
-    contribution: 'Developing and maintaining automation workflows across UI and API layers.',
-    stack: ['Cypress', 'Playwright', 'Postman', 'Swagger/OpenAPI', 'GitHub Actions', 'PostgreSQL'],
-    status: { kind: 'practice', label: 'Ongoing practice', note: 'Core engineering discipline, applied across projects.' },
+    contribution: 'Hands-on design and evaluation of the assistant.',
+    stack: ['Python', 'Claude API', 'MCP', 'LLMs', 'Tool calling'],
+    status: { kind: 'prototype', label: 'Hands-on project', note: 'Not presented as a production deployment.' },
     links: [],
   },
   {
-    id: 'application-development',
+    id: 'ui-regression-api-automation',
     index: '04',
-    name: 'Software Application Development',
-    category: 'Software Engineering',
-    summary: 'Building application features and backend systems across web development and .NET ecosystems.',
-    problem: 'Business applications need features that work, structure that survives change, and data layers that stay trustworthy.',
+    name: 'UI, Regression & API Automation',
+    category: 'Quality Engineering',
+    summary:
+      'Automation and verification work across application workflows, API endpoints, backend business rules, and database outcomes.',
+    problem:
+      'Releases are only as safe as the checks behind them. Coverage has to span the UI, the API, the business rules behind it, and the data that ends up in the database.',
     approach: [
-      { title: 'Backend systems', body: 'C#, VB.NET, .NET Core, and ASP.NET MVC applications.' },
-      { title: 'Frontend', body: 'Vue.js, Angular, and JavaScript interfaces.' },
-      { title: 'Data', body: 'SQL-backed, database-driven features.' },
+      { title: 'UI and regression automation', body: 'Playwright with TypeScript, plus Cypress and Selenium for regression suites.' },
+      { title: 'BDD', body: 'Gherkin feature files with reusable step definitions.' },
+      { title: 'API validation', body: 'Postman and Swagger/OpenAPI checks against endpoints and business rules.' },
+      { title: 'Data verification', body: 'SQL-based checks confirm that database outcomes match expectations.' },
+      { title: 'CI failure investigation', body: 'Azure DevOps and Jenkins failures traced to application, test, data, or environment causes.' },
     ],
-    contribution: 'Feature development, API integration, debugging, and optimisation across web and .NET stacks.',
-    stack: ['C#', 'VB.NET', '.NET Core', 'ASP.NET MVC', 'Vue.js', 'Angular', 'JavaScript', 'SQL'],
-    status: { kind: 'practice', label: 'Professional experience', note: 'No named applications published.' },
+    contribution: 'Built and maintained across professional roles. Presented as a consolidated engineering capability.',
+    stack: ['Playwright', 'TypeScript', 'Cypress', 'Selenium', 'Postman', 'Swagger/OpenAPI', 'SQL', 'Azure DevOps', 'Jenkins'],
+    status: { kind: 'capability', label: 'Engineering capability', note: 'Applied across several roles.' },
     links: [],
   },
 ];

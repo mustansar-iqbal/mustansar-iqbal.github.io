@@ -1,6 +1,5 @@
 /**
- * Central profile + link config. Empty string = not supplied yet.
- * Empty links render as muted, non-clickable placeholders (see ContactLink).
+ * Central profile + link config.
  */
 export interface NavItem {
   label: string;
@@ -10,18 +9,20 @@ export interface NavItem {
 }
 
 export const profile = {
-  name: 'Mustansar Iqbal',
+  name: 'Mustansar Iqbal Hamza',
   initials: 'MI',
-  label: 'AI Software Engineer / Automation Engineer',
-  headline: 'I build intelligent systems that make software work smarter.',
+  label: 'Software Engineer | AI & Agentic Systems | Backend & Quality Engineering',
+  location: 'Islamabad, Pakistan',
+  tagline: 'Backend engineering, browser and API automation, and LLM-based workflows, validated end to end.',
+  headline: 'Deterministic engineering first. AI where it earns its place.',
   intro:
-    'From AI-powered browser automation to dependable software systems, I build solutions that combine intelligent workflows with solid engineering.',
+    'I build and validate production workflows end-to-end, from backend implementation and test automation to AI-assisted recovery and release validation.',
   availability: 'Open to interesting engineering opportunities.',
   links: {
-    github: 'https://github.com/mustansar-iqbal',
+    github: 'https://github.com/mustansariqbal',
     linkedin: 'https://www.linkedin.com/in/mustansar-iqbal-hamza/',
     email: 'mustansariqbal45@gmail.com',
-    resume: '', // TODO: add resume URL, e.g. '/resume.pdf' after placing the file in /public
+    resume: '', // Only set when a real file exists in /public (none today).
   },
 } as const;
 
@@ -30,20 +31,23 @@ export const nav: NavItem[] = [
   { label: 'About', id: 'about' },
   { label: 'Expertise', id: 'expertise', includes: ['skills'] },
   { label: 'Projects', id: 'projects' },
-  { label: 'Experience', id: 'experience' },
+  { label: 'Experience', id: 'experience', includes: ['education'] },
   { label: 'Research', id: 'research', includes: ['philosophy'] },
   { label: 'Contact', id: 'contact' },
 ];
 
 export const about = {
   heading: 'Engineering across software, automation, and intelligence.',
+  lede:
+    'I am a Software Engineer working across AI-powered automation, backend development, and quality engineering.',
   paragraphs: [
-    "I'm a software engineer with experience spanning application development, quality engineering, test automation, and AI-powered systems.",
-    'I enjoy solving complex engineering problems — from building application features and integrating APIs to designing reliable automation workflows and exploring the capabilities of intelligent agents.',
-    'My approach combines practical software engineering, systematic problem-solving, and continuous experimentation.',
+    'My technical background includes .NET, C#, VB.NET, Python, JavaScript, TypeScript, REST APIs, SQL, and modern browser automation frameworks.',
+    'I build and validate production workflows end-to-end, combining deterministic software engineering with AI-assisted capabilities where they provide genuine value.',
+    'My experience includes multi-step browser automation, API and backend validation, CI/CD integration, production debugging, test automation, and LLM-powered workflow recovery.',
+    'I am particularly interested in agentic systems, tool-calling LLMs, and methods for evaluating the reliability of AI agents across multi-step execution trajectories.',
   ],
   pullQuote:
-    "Good engineering is not just about making something work. It's about building systems that remain dependable as complexity grows.",
+    "I believe good engineering is not just about making something work. It's about building systems that remain dependable as complexity grows.",
 };
 
 export const philosophy = [

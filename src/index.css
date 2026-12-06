@@ -13,7 +13,7 @@
   --color-paper-2: #eae6da;
   --color-ink: #12110e;
   --color-ink-2: #3d3a33;
-  --color-mute: #6b675c; /* AA on paper */
+  --color-mute: #5e5a50; /* AA on paper */
   --color-line: #12110e22;
   --color-accent: #ff5a2b;
   --color-accent-ink: #b8310a; /* AA text-safe accent */
@@ -44,11 +44,13 @@ body {
 
 :focus-visible { outline: 2px solid var(--color-accent-ink); outline-offset: 3px; border-radius: 2px; }
 
-/* Subtle paper grain, pure CSS/SVG, no network request */
+/* Subtle paper grain (desktop pointers only, keeps mobile scrolling cheap) */
+@media (hover: hover) and (pointer: fine) {
 body::before {
   content: '';
   position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: 0.35;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
 }
 
 @layer components {

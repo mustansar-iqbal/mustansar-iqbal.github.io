@@ -25,9 +25,9 @@ export default function Expertise() {
                 <p className={`mt-4 max-w-md text-[0.95rem] ${t.sub}`}>{a.blurb}</p>
                 <ul className={`mt-8 grid gap-x-8 border-t pt-5 text-[0.95rem] sm:grid-cols-2 ${t.rule}`}>
                   {a.items.map((item) => (
-                    <li key={item} className="py-1.5">
-                      <span aria-hidden className="mr-2 opacity-50">—</span>
-                      {item}
+                    <li key={item} className="flex gap-2 py-1.5">
+                      <span aria-hidden className="opacity-50">—</span>
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>

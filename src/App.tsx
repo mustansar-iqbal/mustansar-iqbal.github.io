@@ -1,5 +1,6 @@
 import About from './components/About';
 import Contact from './components/Contact';
+import Education from './components/Education';
 import Experience from './components/Experience';
 import Expertise from './components/Expertise';
 import Footer from './components/Footer';
@@ -21,6 +22,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Experience />
+        <Education />
         <Research />
         <Philosophy />
         <Contact />
