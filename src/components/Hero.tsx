@@ -17,7 +17,7 @@ const markGlyph = { ok: '✓', fail: '✗', assist: '↻' } as const;
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-svh flex-col justify-end pb-12 pt-24 lg:pt-28">
+    <section id="home" className="relative flex min-h-svh flex-col justify-center pb-12 pt-20 lg:pt-24">
       <div className="wrap">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b border-line pb-4">
           <p className="eyebrow">{profile.label}</p>
