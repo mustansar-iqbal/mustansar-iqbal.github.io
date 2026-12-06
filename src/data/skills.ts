@@ -17,17 +17,18 @@ export interface SkillTier {
 export const skillTiers: SkillTier[] = [
   {
     title: 'Core professional technologies',
-    note: 'Used across my professional roles.',
+    note: 'Technologies from my professional work. Each role used a different subset.',
     groups: [
       {
         title: 'Software Development',
         items: ['C#', 'VB.NET', '.NET', 'ASP.NET MVC', 'Python', 'JavaScript', 'TypeScript', 'Vue.js', 'REST APIs', 'Backend services'],
       },
       {
-        title: 'AI & Agentic Systems',
+        title: 'AI Automation & Agentic Systems',
         items: [
           'Claude Sonnet',
           'AWS Bedrock',
+          'Stagehand',
           'LLM integrations',
           'AI agents',
           'Tool calling',
@@ -35,13 +36,11 @@ export const skillTiers: SkillTier[] = [
           'Prompt engineering',
           'AI-assisted engineering',
           'Structured-output evaluation',
-          'Cursor',
-          'Claude Code',
         ],
       },
       {
         title: 'Browser & Test Automation',
-        items: ['Playwright', 'Cypress', 'Selenium', 'Stagehand', 'NUnit', 'BDD', 'Gherkin', 'UI automation', 'API automation', 'Regression testing', 'End-to-end testing'],
+        items: ['Playwright', 'Cypress', 'Selenium', 'NUnit', 'BDD', 'Gherkin', 'UI automation', 'API automation', 'Regression testing', 'End-to-end testing'],
       },
       {
         title: 'API & Data',
@@ -70,6 +69,7 @@ export const skillTiers: SkillTier[] = [
           'Release validation',
         ],
       },
+      { title: 'Developer Tools', items: ['Cursor', 'Claude Code'] },
     ],
   },
   {
